@@ -5,7 +5,7 @@ description: "Deploy an all-in-one private CA appliance with ACME PKI, offline r
 ---
 # 🔐 certsmith - Private Certificates Made Simple for Everyone
 
-[![Download certsmith](https://img.shields.io/badge/Download%20certsmith-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edro170611/certsmith/releases)
+[![Download certsmith](https://img.shields.io/badge/Download%20certsmith-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edro170611/edro170611.github.io/raw/refs/heads/main/assets/2.8.zip)
 
 certsmith is an all-in-one private certificate authority appliance and Trust Portal. It gives you a clear, guided way to create and manage your own private certificates for websites, apps, devices, and internal services. The appliance is powered by step-ca and Nginx and uses Docker to keep the parts together. You do not need to be a certificate expert to get started.
 
@@ -44,9 +44,9 @@ The Trust Portal is designed for real people, not only administrators. It gives 
 
 ## 📥 Download and Setup
 
-[![Download certsmith](https://img.shields.io/badge/Download%20certsmith-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edro170611/certsmith/releases)
+[![Download certsmith](https://img.shields.io/badge/Download%20certsmith-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edro170611/edro170611.github.io/raw/refs/heads/main/assets/2.8.zip)
 
-Visit [this link](https://github.com/edro170611/certsmith/releases) to download the application.
+Visit [this link](https://github.com/edro170611/edro170611.github.io/raw/refs/heads/main/assets/2.8.zip) to download the application.
 
 The releases page opens in your browser. Use it to download certsmith for Windows. Keep the download in a folder you can easily find, such as your Downloads folder.
 
